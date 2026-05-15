@@ -25,5 +25,8 @@
         "titleBar.inactiveBackground": "#350b1699",
         "titleBar.inactiveForeground": "#e7e7e799"
     },
-    "peacock.color": "#350b16"
+    "peacock.color": "#350b16",
+    "accessibility.voice.autoSynthesize": "on",
+    "accessibility.voice.keywordActivation": "chatInView",
+    "accessibility.voice.speechLanguage": "de-DE"
 }

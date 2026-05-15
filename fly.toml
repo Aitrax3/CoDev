@@ -1,0 +1,29 @@
+# Replace "codev" with your Fly app name if needed.
+app = "codev"
+primary_region = "fra"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  PORT = "8787"
+  DB_PATH = "/data/devint.db"
+  REPO_STORE_PATH = "/data/repos"
+  # Set this to the deployed web app URL if using a separate frontend deployment:
+  # WEB_BASE = "https://your-frontend-app.fly.dev"
+
+[[services]]
+  internal_port = 8787
+  protocol = "tcp"
+
+  [[services.ports]]
+    handlers = ["http"]
+    port = "80"
+
+  [[services.ports]]
+    handlers = ["tls", "http"]
+    port = "443"
+
+[[mounts]]
+  source = "data"
+  destination = "/data"
