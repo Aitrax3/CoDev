@@ -4,6 +4,7 @@ dist
 .env
 .env.*
 .npm-cache
+.npm-logs
 
 # app data
 data
