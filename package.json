@@ -1,0 +1,20 @@
+{
+  "name": "codev",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run --workspaces dev",
+    "build": "npm run --workspaces build",
+    "test": "npm run --workspaces test",
+    "lint": "npm run --workspaces lint"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
